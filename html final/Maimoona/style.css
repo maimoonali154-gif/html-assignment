@@ -1,0 +1,26 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Castoro+Titling&display=swap');
+.main{
+    background-color:#800e13;
+}
+#bless{
+    font-size:80px;
+    word-spacing: 2em;
+    font-family:  "Cinzel Decorative", serif;
+    border-style: solid;border-color: aliceblue;background-color: aliceblue;
+}
+.mid{
+    background-color: rgb(184, 42, 42);
+}
+.lorem{
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: lighter;
+}
+.no{font-family: "IBM Plex Sans", sans-serif;}
+#INSPIRED{font-family:"Castoro Titling", serif;
+color: aliceblue;
+font-weight:lighter;
+font-size: 40px;
+}
