@@ -1,0 +1,26 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+
+
+.name{
+    font-family: "Cinzel", serif;;
+    text-align: center;
+    font-size:40px;
+    font-weight: bold;
+    color:#326080 ;
+}
+#first{
+    color:#345C32 ;
+    font-size: 20px;
+    text-align: center;
+}
+#sec{
+    color:#345C32 ;
+    font-size: 20px;
+    text-align: center;
+}
+#third{
+    color:#345C32 ;
+    font-size: 20px;
+    text-align: center;
+}
